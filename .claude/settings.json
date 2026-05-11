@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -c \"test -d .claude-plugins/dk-agentic || git clone https://github.com/danfking/dk-agentic.git .claude-plugins/dk-agentic\"",
+            "timeout": 30000
+          }
+        ]
+      }
+    ]
+  }
+}
